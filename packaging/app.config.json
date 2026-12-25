@@ -1,0 +1,17 @@
+{
+  "id": "org.webos.basemytv",
+  "version": "0.1.0",
+  "title": "BaseMyTV",
+  "vendor": "BaseMyTV",
+  "packageName": "BaseMyTV",
+  "iconColor": "#0a84ff",
+  "resolution": "1920x1080",
+  "supportsQuickStart": true,
+  "handlesRelaunch": false,
+  "permissions": [
+    "applications",
+    "applications.launcher",
+    "system.notifications"
+  ],
+  "assetsDir": "packaging/assets"
+}

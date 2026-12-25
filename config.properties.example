@@ -1,0 +1,17 @@
+# Copy to config.properties and fill in. All optional — without a TMDB key the
+# app still works, picks/weather-by-key features just stay off.
+
+# Your city (used by weather/trending if your app reads window.CONFIG)
+latitude=40.7128
+longitude=-74.0060
+city=
+
+# TMDB (themoviedb.org → Settings → API, free). Secret: never commit the real file.
+tmdb_key=
+tmdb_region=US
+
+# Units
+currency=USD
+temperature=auto
+show_crypto=true
+hide_animation=false
